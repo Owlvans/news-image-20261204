@@ -41,22 +41,39 @@ whose event fell on another day were dropped into the DATE CHECK list.
    sentenced Friday December 4 at 9:30 a.m. Eastern in Greenbelt,
    Maryland, before Judge Theodore Chuang, after pleading guilty in
    June to one count of willfully retaining national defense
-   information; the DOJ has asked for parts of the hearing to be held
-   in secret). Marked TODAY in the image.
+   information; AP reporting adds that prosecutors are recommending
+   a five-year prison sentence while his attorneys request probation;
+   the DOJ has asked for parts of the hearing to be held in secret).
+   Marked TODAY in the image.
    https://www.newstro.com/articles/john-bolton-sentencing-classified-information-december-4-2026.html
-8. Hong Kong Abby Choi verdicts — day record, 4 Dec 2026 (the
-   ex-husband and former in-laws of Hong Kong socialite Abby Choi were
-   found guilty of murder; the story was covered by 4 outlets on
-   4 December 2026).
-   https://nationsmap.com/news/
-9. Paris 'human zoo' remains return — AP, 4 Dec 2026 (after 134 years,
-   six Indigenous people from South America who died in Paris's
-   'human zoo' head home). AP day listing, Dec 04, 2026.
-10. Moscow demands journalist's release — AP, 4 Dec 2026 (the Russian
-    Foreign Ministry demanded the release of a Russian journalist
-    arrested by US Homeland Security / held in ICE custody; DHS says
-    he should not have been admitted to the US). AP day listing,
-    Dec 04, 2026.
+8. Hong Kong Abby Choi verdicts — Reuters + AP, Fri 4 Dec 2026 (a
+   Hong Kong court found three men — ex-husband Alex Kwong, his
+   father Kwong Kau and his brother Anthony Kwong — guilty of the
+   murder of model Abby Choi; Judge Brian Keith sentenced all three
+   to life in prison the same day).
+   https://www.reuters.com/world/china/hong-kong-court-finds-three-guilty-models-gruesome-murder-2026-12-04/
+9. Paris 'human zoo' remains return — MOVED TO DATE CHECK after
+   re-audit: AP's own text dates the custody ceremony to Thursday
+   ("A delegation from French Guiana took custody of their remains
+   at a ceremony at a Paris museum on Thursday") and the AFP photo
+   of the ceremony is dated December 3, 2026; only the flight home
+   falls on Friday. Not cleanly a 4 Dec event, so it is named in the
+   image's DATE CHECK footer instead of a card.
+   https://dailyfoxnews.com/news/98804/indigenous-people-from-south-america-who-died-in-paris-human-zoo-head-home
+10. Moscow demands journalist's release — MOVED TO DATE CHECK after
+    the second audit round: AP's own text (Rebecca Santana, published
+    4 Dec) dates the Foreign Ministry demand to Thursday ("The
+    Russian Ministry of Foreign Affairs on Thursday demanded the
+    release of a Russian journalist arrested by the U.S. Department
+    of Homeland Security") and Reuters reported the same demand on
+    3 Dec 2026; the arrest itself was on Wednesday 2 Dec in
+    Arlington, Virginia. A 3 Dec event, so it is named in the DATE
+    CHECK footer, not a card.
+    https://www.reuters.com/business/media-telecom/moscow-warns-us-over-detention-russias-channel-one-reporter-2026-12-03/
+10b. Card 10 (replacement): Niemann's Australian Open lead — AP,
+    Fri 4 Dec 2026 (see item 15 for the article; the winner of the
+    Australian Open receives an invitation to next year's Masters,
+    which is also the ALSO panel's golf line).
 11. Yen near 160 — Reuters, 4 Dec 2026 (rate-hike bets have propelled
     the dollar toward a sixth straight week of gains; the yen is
     straddling 160 per dollar, keeping intervention fears simmering).
@@ -67,6 +84,11 @@ whose event fell on another day were dropped into the DATE CHECK list.
     https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-04/
 13. European stocks set for a dour open — Reuters, 4 Dec 2026.
     https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-04/
+13b. Card 9 (replacing the Paris remains story after re-audit):
+    F1 Abu Dhabi finale — the 2026 Formula 1 season finale gets
+    underway on Friday 4 December at the Abu Dhabi Grand Prix
+    (Dec 4-6), with Friday practice sessions ahead of Sunday's
+    title-deciding race. F1 calendar; reported 4 Dec 2026.
 
 ## ALSO ON FRIDAY (items 14-25)
 
@@ -74,12 +96,18 @@ whose event fell on another day were dropped into the DATE CHECK list.
     arrived and the UN Security Council still cannot agree on a
     successor to Secretary-General Antonio Guterres as the Dec 31
     deadline nears). AP day listing, Dec 04, 2026.
-15. Australian Open golf — AP, 4 Dec 2026 (Joaquin Niemann takes the
-    36-hole lead at the Australian Open, with Rory McIlroy starting
-    his second round). AP day listing, Dec 04, 2026.
-16. NHL offer sheet — AP, 4 Dec 2026 (the Detroit Red Wings match the
-    Seattle Kraken's offer sheet and keep defenceman Simon Edvinsson,
-    per an AP source). AP day listing, Dec 04, 2026.
+15. Australian Open golf — AP, Fri 4 Dec 2026 (Joaquin Niemann took
+    the early clubhouse lead Friday with a 3-under 68 at Kingston
+    Heath, a two-round total of 8-under 134, with Rory McIlroy just
+    starting his second round; Adam Scott shot 73 to be 3-over par,
+    in danger of missing the projected even-par 142 cut). AP article
+    published 2026-12-04T02:05Z, carried by TSN.
+    https://www.tsn.ca/golf/article/with-mcilroy-starting-his-second-round-niemann-takes-36-hole-lead-at-australian-open/
+16. NHL offer sheet — Reuters, 4 Dec 2026 (the Detroit Red Wings
+    matched the two-year, $19 million offer sheet defenceman Simon
+    Edvinsson signed with the Seattle Kraken; matched Thursday
+    evening ET = Friday 4 Dec UTC, first reported 4 Dec).
+    https://www.reuters.com/sports/reports-red-wings-match-krakens-19m-offer-sheet-simon-edvinsson--flm-2026-12-04/
 17. Euro zone data day — Reuters, 4 Dec 2026 (key developments that
     could influence markets on Friday: November S&P PMI data for
     France, Germany, UK and euro zone; euro zone retail sales).
@@ -93,9 +121,16 @@ whose event fell on another day were dropped into the DATE CHECK list.
     (OpenAI's annualized revenue ended November at roughly $50 billion,
     about 20% below its internal goal, against a year-end goal of at
     least $70 billion set in October).
-21. Iran takes ECO presidency — 18th ECO Summit record (Iran will
-    begin its rotating presidency of the ECO starting December 4,
-    2026; heads of state from all 10 member countries attend).
+21. ECO presidency claim — REMOVED in the second audit round: two
+    sources conflict (the summit secretary's account has Iran
+    beginning its rotating ECO presidency on December 4; a Voice of
+    Russia report has Pakistan assuming the ECO chairmanship for
+    2026-27). Replaced in the ALSO panel by the RBI item below.
+21b. RBI rate hike — Indian market reports, Fri 4 Dec 2026 (the
+    Reserve Bank of India raised its key benchmark rate by 50 basis
+    points to 6% on Friday, surpassing market estimates; gold and
+    silver prices crashed on the MCX in the same session).
+    https://upstox.com/news/market-news/commodities/gold-and-silver-crash-on-mcx-after-rbi-s-50-bps-rate-hike-comex-gold-and-silver-under-pressure-ahead-of-us-jobs-data/article-204495/
 22. Dollar's sixth weekly gain — Reuters, 4 Dec 2026 (those rate-hike
     bets have helped propel the dollar toward a sixth straight week
     of gains).
@@ -106,8 +141,13 @@ whose event fell on another day were dropped into the DATE CHECK list.
 24. Kyiv day of mourning — reported for Friday 4 Dec 2026 (Kyiv
     mourns on Friday the victims of Thursday's shopping-centre
     strike; President Zelenskyy presses for Patriot interceptors).
-25. Metals slide — market data, 4 Dec 2026 (spot gold -2.2% and spot
-    silver -5.1% in trading before the US open on Friday).
+25. Metals slide — CORRECTED in the second audit round to Reuters'
+    figures: spot gold fell 1.1% to $3,689.02 per ounce by 0348 GMT
+    on Friday and spot silver fell 3% to $44.53, as the dollar firmed
+    ahead of the US payrolls data. (An earlier draft carried
+    -2.2% / -5.1% figures from a secondary market graphic; no wire
+    snapshot matched them, so they were replaced.)
+    https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/
 
 ## DATE CHECK exclusions (real dates)
 
@@ -120,3 +160,11 @@ whose event fell on another day were dropped into the DATE CHECK list.
 - Strait of Hormuz tanker mine claim — 3 Dec 2026 (IRGC statement).
 - Nepal flood missing declared dead — announced 2 Dec 2026; the
   floods were in August 2026.
+- Paris 'human zoo' remains handover — the custody ceremony was on
+  Thursday 3 Dec 2026 (AP text; AFP photo dated 3 Dec); only the
+  flight home to French Guiana falls on 4 Dec, so the story is not
+  counted as a 4 Dec card.
+- Moscow's demand to free Channel One correspondent Mikhail
+  Akinchenko — the demand was issued on Thursday 3 Dec 2026 and
+  reported by Reuters the same day (AP's write-up ran 4 Dec); the
+  arrest itself was on Wednesday 2 Dec 2026 in Arlington, Virginia.

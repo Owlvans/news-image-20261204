@@ -10,7 +10,7 @@ secondary, and a warm sand world map.
   NUMBERS stat strip (6 figures), 13 numbered story cards (three
   larger lead cards), each with a drawn scene or chart (AI selloff
   chart, Yoon courthouse with its 23-year figure, SoftBank whipsaw
-  chart, ECO tower, gavel, scales, triumphal arch, yen line, jobs
+  chart, ECO tower, gavel, scales, F1 car, yen line, jobs
   calendar), a REGION · FIELD tag, a factual deck, a WHY IT MATTERS
   line, a wire source line and a status chip (CONFIRMED / OFFICIAL /
   CLAIM / TODAY); a WHERE IT HAPPENED world map (rendered on its own

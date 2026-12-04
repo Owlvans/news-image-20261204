@@ -162,22 +162,21 @@ def scene(kind, w_, h_):
             g.line([sx, 10, sx + 7, 22], fill=CHAR2, width=1)
             g.arc([sx - 9, 20, sx + 9, 30], 0, 180, fill=CORAL_D, width=3)
         g.ellipse([cx - 3, 3, cx + 3, 9], fill=CORAL_D)
-    elif kind == "arch":
-        g.rectangle([cx - 30, 8, cx - 20, h_ - 6], fill=(150, 130, 90))
-        g.rectangle([cx + 20, 8, cx + 30, h_ - 6], fill=(150, 130, 90))
-        g.rectangle([cx - 32, 4, cx + 32, 12], fill=(150, 130, 90))
-        g.rectangle([cx - 8, 18, cx + 8, h_ - 6], fill=SKY)
-        g.polygon([(cx + 40, cy), (cx + 56, cy), (cx + 56, cy - 4), (cx + 66, cy + 2),
-                   (cx + 56, cy + 8), (cx + 56, cy + 4), (cx + 40, cy + 4)], fill=TEAL)
-    elif kind == "press":
-        g.rectangle([cx - 34, cy - 14, cx + 20, cy + 14], fill=(255, 255, 255), outline=CHAR2, width=2)
-        g.rectangle([cx - 30, cy - 10, cx + 16, cy - 4], fill=CHAR2)
-        for i in range(3):
-            g.line([cx - 30, cy + 2 + i * 4, cx + 16, cy + 2 + i * 4], fill=(170, 170, 170), width=2)
-        g.ellipse([cx + 26, cy - 10, cx + 42, cy + 6], outline=CORAL_D, width=3)
-        g.polygon([(cx + 34, cy - 6), (cx + 36.5, cy - 1), (cx + 41, cy - 1), (cx + 37.5, cy + 2),
-                   (cx + 38.5, cy + 6), (cx + 34, cy + 3.5), (cx + 29.5, cy + 6), (cx + 30.5, cy + 2),
-                   (cx + 27, cy - 1), (cx + 31.5, cy - 1)], fill=CORAL_D)
+    elif kind == "f1":
+        g.arc([8, 2, w_ - 8, h_ + 16], 200, 330, fill=(150, 150, 150), width=5)
+        g.rounded_rectangle([cx - 30, cy - 2, cx + 26, cy + 8], radius=5, fill=CORAL_D)
+        g.polygon([(cx + 20, cy - 2), (cx + 34, cy - 10), (cx + 36, cy - 2)], fill=CHAR2)
+        g.rectangle([cx - 36, cy - 8, cx - 28, cy + 2], fill=CHAR2)
+        g.ellipse([cx - 24, cy + 4, cx - 10, cy + 16], fill=CHAR)
+        g.ellipse([cx + 12, cy + 4, cx + 26, cy + 16], fill=CHAR)
+        g.text((10, 4), "TITLE DECIDER", font=sans(8, True), fill=CORAL_D)
+    elif kind == "golf":
+        g.rectangle([0, h_ - 10, w_, h_], fill=(96, 150, 90))
+        g.line([cx + 18, 8, cx + 18, h_ - 12], fill=CHAR2, width=2)
+        g.polygon([(cx + 18, 8), (cx + 34, 12), (cx + 18, 16)], fill=CORAL)
+        g.ellipse([cx + 12, h_ - 13, cx + 24, h_ - 7], fill=(40, 40, 40))
+        g.ellipse([cx - 26, h_ - 12, cx - 20, h_ - 6], fill=(255, 255, 255))
+        g.text((10, 6), "8-UNDER 134", font=sans(9, True), fill=(14, 110, 70))
     elif kind == "yen":
         g.text((14, cy), "¥", font=serif(24, True), fill=CHAR2, anchor="lm")
         g.line([44, cy - 8, w_ - 10, cy - 8], fill=(170, 170, 170), width=1)
@@ -215,7 +214,7 @@ STATS = [
     ("23 YRS", "YOON'S CUT SENTENCE"),
     ("$51,835", "BITCOIN, TWO-YEAR LOW"),
     ("160", "YEN PER DOLLAR"),
-    ("134 YRS", "PARIS REMAINS RETURN"),
+    ("LIFE", "CHOI KILLERS JAILED FOR LIFE"),
     ("9:30 ET", "BOLTON SENTENCING TODAY"),
 ]
 sy, sh = 89, 39
@@ -317,20 +316,20 @@ SMALL = [
      "WHY: Trade talks amid US-Iran tension.", "ARAB NEWS — 4 DEC", "TODAY", "eco"),
     (7, "US · COURTS", "Bolton faces sentencing in Maryland today",
      "Ex-NSA chief John Bolton, who pled guilty over classified files, "
-     "is sentenced at 9:30am ET.",
+     "is sentenced at 9:30am ET; prosecutors seek 5 years.",
      "WHY: A Trump-era insider faces prison.", "COURT DOCKET — 4 DEC", "TODAY", "gavel"),
-    (8, "ASIA · HONG KONG", "Abby Choi's ex, in-laws guilty of murder",
-     "A Hong Kong court found the ex-husband and former in-laws of "
-     "socialite Abby Choi guilty.",
-     "WHY: Verdict ends a case that gripped HK.", "DAY RECORD — 4 DEC", "OFFICIAL", "scales"),
-    (9, "EUROPE · PARIS", "After 134 years, 'human zoo' dead head home",
-     "Six Indigenous South Americans who died in Paris's human zoo are "
-     "finally returning home.",
-     "WHY: A colonial-era wrong partly undone.", "AP — 4 DEC", "CONFIRMED", "arch"),
-    (10, "US · RUSSIA", "Moscow demands journalist's release from ICE",
-     "Russia's foreign ministry wants its journalist freed; DHS says he "
-     "should not have been admitted.",
-     "WHY: A new US-Russia row over detention.", "AP — 4 DEC", "CONFIRMED", "press"),
+    (8, "ASIA · HONG KONG", "Abby Choi killers guilty, jailed for life",
+     "A Hong Kong jury convicted Choi's ex-husband, his father and his "
+     "brother of her murder; all three got life.",
+     "WHY: Verdict ends a case that gripped HK.", "REUTERS · AP — 4 DEC", "OFFICIAL", "scales"),
+    (9, "SPORT · ABU DHABI", "F1 title decider opens in Abu Dhabi",
+     "The 2026 season finale weekend begins today with Friday practice; "
+     "the championship is settled Sunday.",
+     "WHY: A whole season rides on one Sunday.", "F1 — 4 DEC", "TODAY", "f1"),
+    (10, "SPORT · MELBOURNE", "Niemann takes 36-hole lead at Australian Open",
+     "Joaquin Niemann shot 3-under 68 at Kingston Heath for 8-under 134, "
+     "leading by two as McIlroy began round two.",
+     "WHY: The winner earns a Masters invitation.", "AP — 4 DEC", "CONFIRMED", "golf"),
     (11, "ASIA · CURRENCIES", "Yen straddles 160; intervention fears simmer",
      "Rate-hike bets push the dollar up; the yen hovers at 160 per "
      "dollar, an uncomfortable level.",
@@ -388,11 +387,12 @@ poly([(113, -22), (114, -31), (117, -35), (124, -33), (130, -32), (136, -35), (1
 
 PINS = {
     1: (-122, 37), 4: (-74, 41), 7: (-77, 39), 12: (-77, 39),
-    9: (2, 48), 13: (8, 50), 10: (37, 55), 2: (127, 37), 5: (127, 37),
-    3: (139, 35), 11: (139, 35), 8: (114, 22), 6: (51, 35),
+    13: (8, 50), 2: (127, 37), 5: (127, 37),
+    3: (139, 35), 11: (139, 35), 8: (114, 22), 6: (51, 35), 9: (54, 24),
+    10: (145, -37),
 }
 PIN_OFF = {1: (-4, -6), 4: (10, -8), 7: (-11, 7), 12: (12, 9),
-           9: (4, 0), 13: (6, -8), 10: (4, -6), 2: (-11, -4), 5: (11, 6),
+           13: (6, -8), 2: (-11, -4), 5: (11, 6), 10: (0, 0),
            3: (-10, -6), 11: (11, 7), 8: (0, 4), 6: (0, 0)}
 for n, (lon, lat) in PINS.items():
     x, y = pt(lon, lat)
@@ -411,17 +411,17 @@ d.text((AX + AW - 10, ZY + 9), "12 MORE — 25 IN ALL", font=sans(9, True),
        fill=(178, 178, 184), anchor="ra")
 ALSO = [
     "UN still deadlocked on next secretary-general; Dec 31 nears — AP",
-    "Niemann takes 36-hole lead at the Australian Open — AP",
-    "Red Wings match Kraken offer sheet to keep Edvinsson — AP",
+    "Australian Open winner earns a Masters invitation — AP",
+    "Red Wings match Kraken's $19m offer sheet for Edvinsson — Reuters",
     "Euro zone PMI + retail sales data land on Friday — Reuters",
     "NBA Cup quarter-finals tip off across Dec 4-5 — NBA",
     "Fed meets Dec 8-9; a December hike is priced in — Reuters",
     "OpenAI ~20% below internal Q4 outlook; $50bn run-rate — WSJ",
-    "Iran begins its rotating ECO presidency today — ECO",
+    "RBI surprises with a 50bp rate hike to 6% — reports",
     "Dollar heads for a sixth straight weekly gain — Reuters",
-    "F1 finale opens in Abu Dhabi; title decided Sunday — F1",
+    "Scott 3-over, in danger of missing the Australian Open cut — AP",
     "Kyiv mourns mall victims; Zelenskyy presses for air defence — reports",
-    "Gold -2.2%, silver -5.1% before the US open — market data",
+    "Spot gold -1.1% to $3,689; silver -3% before payrolls — Reuters",
 ]
 colw = (AW - 20 - 14) / 2
 for i, t in enumerate(ALSO):
@@ -452,9 +452,10 @@ d.rectangle([0, FY, W, H], fill=(240, 234, 220))
 d.line([0, FY, W, FY], fill=CORAL, width=2)
 d.text((14, FY + 5), "DATE CHECK — LEFT OUT, BECAUSE THE EVENT WAS NOT ON 4 DECEMBER:",
        font=sans(9, True), fill=CHAR)
-excl = ("US officials met AI-accord signers — the meeting was on Thu 3 Dec, reported 4 Dec  ·  Nvidia chief "
-        "Huang's Senate testimony — 3 Dec  ·  Kyiv shopping-centre strike — 3 Dec  ·  Hormuz tanker mine "
-        "claim — 3 Dec  ·  Nepal flood missing declared dead — announced 2 Dec, floods in August")
+excl = ("US officials met AI-accord signers — meeting was Thu 3 Dec, reported 4 Dec  ·  Huang's Senate "
+        "testimony — 3 Dec  ·  Kyiv mall strike — 3 Dec  ·  Hormuz mine claim — 3 Dec  ·  Paris 'human zoo' "
+        "ceremony — Thu 3 Dec (flight home 4 Dec)  ·  Moscow's journalist-release demand — Thu 3 Dec "
+        "(arrest 2 Dec)  ·  Nepal dead declared — announced 2 Dec, floods in August")
 yy = FY + 20
 for ln in wrap(excl, sans(8), W - 28):
     d.text((14, yy), ln, font=sans(8), fill=BODY)
